@@ -1,0 +1,10 @@
+{
+  "status": "candidate",
+  "bundleSha256": "72db3d56d238c4e7b13ef2535b76f0f86db5d0fd83fa922aae217c701c4d39fc",
+  "sourceRepository": "pickaxeproject/v2-embed-script",
+  "sourceHead": "0e001709940ae7bc5313f27019b4f9dd7e25ac2e",
+  "buildCommit": "074acadfc13691957207fabd7b7d949ad144e2b9",
+  "sourceTree": "547431b619aa848c5c4e6356cbc1be9475ae43a6",
+  "workflowRun": "https://github.com/pickaxeproject/v2-embed-script/actions/runs/49317683350",
+  "sourcePullRequest": "https://github.com/pickaxeproject/v2-embed-script/pull/203"
+}
